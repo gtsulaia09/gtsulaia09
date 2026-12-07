@@ -53,6 +53,44 @@ def replace(text, name, body):
     return pattern.sub(lambda m: f"{m.group(1)}\n{body}\n{m.group(3)}", text)
 
 
+SIGN_OFFS = [
+    "Sir, shall I deploy to production?",
+    "Sir, the backlog is groomed. Shall we suit up?",
+    "Sir, I've taken the liberty of writing the tests.",
+    "Sir, may I remind you it is Friday. Deploy anyway?",
+    "Sir, the requirements have changed. Again.",
+    "Sir, the client would like it 'more premium'.",
+    "Sir, all builds are green. Suspiciously green.",
+]
+
+
+def jarvis(repos, languages, stars):
+    """A J.A.R.V.I.S.-style status report built from live numbers. The sign-off rotates daily."""
+    now = datetime.now(timezone.utc)
+    latest = repos[0] if repos else None
+    live = sum(1 for r in repos if r.get("homepage"))
+
+    def line(label, value):
+        return f"  ▸ {label} {'.' * max(2, 22 - len(label))} {value}"
+
+    lines = [
+        "&gt; J.A.R.V.I.S., status report.",
+        "",
+        line("Suits in the lab", f"{len(repos)} public projects"),
+        line("Flight-ready", f"{live} with live demos"),
+        line("Latest upgrade", f"{latest['name']} ({ago(latest['pushed_at'])})" if latest else "none yet"),
+        line("Primary alloy", languages.most_common(1)[0][0] if languages else "unknown"),
+        line("Stars collected", stars),
+        line("Coffee reserves", "critical ☕"),
+        line("Vibe level", "100%"),
+        "",
+        f"&gt; {SIGN_OFFS[now.timetuple().tm_yday % len(SIGN_OFFS)]}",
+        "",
+        f"  <sub>log updated {now:%Y-%m-%d %H:%M} UTC</sub>",
+    ]
+    return "<pre>\n" + "\n".join(lines) + "\n</pre>"
+
+
 def main():
     repos = [r for r in api(f"/users/{USER}/repos?per_page=100&type=owner&sort=pushed")
              if not r["fork"] and not r["archived"] and r["name"].lower() != USER.lower()]
@@ -78,6 +116,7 @@ def main():
     text = README.read_text(encoding="utf-8")
     text = replace(text, "RECENT", "\n".join(rows))
     text = replace(text, "NUMBERS", numbers)
+    text = replace(text, "JARVIS", jarvis(repos, languages, stars))
     README.write_text(text, encoding="utf-8", newline="\n")
 
 

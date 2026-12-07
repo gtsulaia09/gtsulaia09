@@ -196,12 +196,6 @@ looking_for: Remote or on-site roles in product, project management or developme
 - **Test like a user.** QA habits from day one: edge cases, regressions, real data.
 - **Keep everyone aligned.** Business, developers and clients speak through one backlog.
 
-<p align="center">
-  <img src="./assets/vibe-coder.jpg" width="380" alt="Tony Stark shaping a holographic Iron Man suit with his hands. Caption: Growing up is realizing Tony was a total vibe coder." />
-  <br/>
-  <sub>Same energy. Via <a href="https://x.com/krishdotdev">@krishdotdev</a></sub>
-</p>
-
 ---
 
 ## 🎓 Education & training
@@ -242,6 +236,45 @@ looking_for: Remote or on-site roles in product, project management or developme
     <img width="100%" alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/gtsulaia09/gtsulaia09/output/github-snake.svg" />
   </picture>
 </p>
+
+---
+
+<details>
+<summary><b>🦾 CLASSIFIED: how the code really gets written</b> <sub>· clearance required, click to open</sub></summary>
+<br/>
+
+<table>
+<tr>
+<td width="46%" valign="top">
+  <img src="./assets/vibe-coder.jpg" width="100%" alt="Tony Stark shaping a holographic Iron Man suit with his hands. Caption: Growing up is realizing Tony was a total vibe coder." />
+  <br/>
+  <sub>Exhibit A. Via <a href="https://x.com/krishdotdev">@krishdotdev</a></sub>
+</td>
+<td width="54%" valign="top">
+
+<!-- JARVIS:START -->
+<pre>
+&gt; J.A.R.V.I.S., status report.
+
+  ▸ Suits in the lab ...... 10 public projects
+  ▸ Flight-ready .......... 7 with live demos
+  ▸ Latest upgrade ........ sports-intel-engine (just now)
+  ▸ Primary alloy ......... TypeScript
+  ▸ Stars collected ....... 9
+  ▸ Coffee reserves ....... critical ☕
+  ▸ Vibe level ............ 100%
+
+&gt; Sir, the client would like it 'more premium'.
+
+  <sub>log updated 2026-12-07 17:02 UTC</sub>
+</pre>
+<!-- JARVIS:END -->
+
+</td>
+</tr>
+</table>
+
+</details>
 
 ---
 

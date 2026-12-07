@@ -337,13 +337,7 @@ You never listen. Just like stakeholders and the acceptance criteria.
 
 Okay. You win. 🏆 **Secret 6/7: persistence unlocked.**
 
-Here's a cookie 🍪 and two toasts from my two native languages:
-
-> 🇬🇪 **გაუმარჯოს მწვანე ტესტებს და დროულ რელიზებს!**
-> <br/><sub>"To green tests and on-time releases!" A supra toast for developers.</sub>
-
-> 🇷🇺 **Работает — не трогай.**
-> <br/><sub>"If it works, don't touch it." The oldest law of engineering.</sub>
+Here's a cookie 🍪
 
 If you made it this far, write **supra** in your first message to me, so I know you found it. 🕵️
 

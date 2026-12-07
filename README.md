@@ -51,10 +51,10 @@ looking_for: Remote or on-site roles in product, project management or developme
       <img src="https://img.shields.io/badge/AI%20assistant-8b5cf6?style=flat-square" />
       <img src="https://img.shields.io/badge/3%20languages-0ea5e9?style=flat-square" />
       <br/><br/>
-      🌐 <a href="https://gtsulaia09.github.io/bimmercode/">Live demo</a>
+      🌐 <a href="https://bimmercodes.net/">bimmercodes.net</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/gtsulaia09/navWeather">wayther</a></h3>
+      <h3><a href="https://github.com/gtsulaia09/navWeather">WayTher</a></h3>
       Navigation app that tells you the weather you will actually meet on your road: where you will be, when, and what the forecast is there. Built on open data and runs on the device, with no API keys or paid services.
       <br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -87,7 +87,55 @@ looking_for: Remote or on-site roles in product, project management or developme
       🌐 <a href="https://gtsulaia09.github.io/alfaVIN/">Live demo</a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gtsulaia09/croco-games">Croco Games</a></h3>
+      Georgian card and board classics (Joker, Bura, Durak, Hold'em, Dominoes, Nardi and more) in live rooms with friends or against bots. Server-authoritative engines, fair shuffling, built against OWASP ASVS Level 2.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Durable%20Objects-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+      <br/><br/>
+      🌐 <a href="https://corpo-games.org/">Live site</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gtsulaia09/sports-intel-engine">Sports Intelligence</a></h3>
+      Backtested win probabilities for football, the NBA, EuroLeague and tennis from free public data: Elo, Dixon–Coles and calibrated stacking, with a hash-chained forecast ledger.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Machine%20learning-8b5cf6?style=flat-square" />
+      <br/><br/>
+      🌐 <a href="https://frontend-henna-rho-72.vercel.app">Live app</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gtsulaia09/bookReader">BookReader</a></h3>
+      Local-first macOS studio that turns English books into Russian audiobooks: local LLM translation, review, local TTS narration, M4B audiobooks and private YouTube uploads.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/gtsulaia09/landFall">Landfall</a></h3>
+      Provably fair multiplayer instant game: anchor at one of six harbors, the storm wrecks one, survivors split its cargo. Hash-chain RNG, pari-mutuel settlement, virtual credits only.
+      <br/><br/>
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/PixiJS-e72264?style=flat-square" />
+      <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
+      <br/><br/>
+      🌐 <a href="https://landfall.giowulaia76.workers.dev/">Play the demo</a>
+    </td>
+  </tr>
 </table>
+
+<p align="center">
+  <b>Also:</b>
+  <a href="https://github.com/gtsulaia09/geoLangFixer">geoLangFixer</a> (fix Georgian typed on an English layout) ·
+  <a href="https://github.com/gtsulaia09/neon-bloom-bouquet">Neon Bloom</a> (an animated neon bouquet with a live note)
+</p>
 
 ---
 

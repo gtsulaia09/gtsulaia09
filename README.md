@@ -1,21 +1,12 @@
-<!--
-  👋 Hello, source reader.
-  You opened the raw README, which means you check how things are built, not just how they look.
-  I like that in a teammate.
-
-  This page hides 7 secrets. Hints: hover, click, scroll all the way down,
-  and maybe open the thing that tells you not to.
--->
-
 <!-- Header banner -->
-<img width="100%" src="./header.svg" alt="Giorgi Tsulaia" title="🕵️ Secret 1/7: you hover over things. Good instinct for a QA mindset." />
+<img width="100%" src="./header.svg" alt="Giorgi Tsulaia" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2C9FE5&center=true&vCenter=true&width=640&lines=Product+Owner+%26+Project+Manager;Full-Stack+Developer;Fintech+%7C+Payments+%7C+KYC%2FAML;From+requirements+to+production" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img width="260" src="https://komarev.com/ghpvc/?username=gtsulaia09&label=PROFILE%20VIEWS&color=ff3d71&style=for-the-badge" alt="Profile views" title="🎯 Secret 2/7: visitor #1000 gets bragging rights. Screenshot it and send it to me." />
+  <img width="260" src="https://komarev.com/ghpvc/?username=gtsulaia09&label=PROFILE%20VIEWS&color=ff3d71&style=for-the-badge" alt="Profile views" />
   <br/>
   <sub>👀 …and you just became one of them. Hi!</sub>
 </p>
@@ -181,7 +172,7 @@ looking_for: Remote or on-site roles in product, project management or developme
 
 **Development**
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,cs,nodejs&perline=8" title="⌨️ Secret 3/7: yes, I also know how to exit Vim. :q!" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,html,css,cs,nodejs&perline=8" />
 </p>
 
 **Tools**
@@ -207,33 +198,6 @@ looking_for: Remote or on-site roles in product, project management or developme
 - **Ship in small steps.** Short iterations, visible progress, fewer surprises.
 - **Test like a user.** QA habits from day one: edge cases, regressions, real data.
 - **Keep everyone aligned.** Business, developers and clients speak through one backlog.
-
-<details>
-<summary><sub>🐞 …and my <i>actual</i> debugging algorithm (patent pending)</sub></summary>
-<br/>
-
-```mermaid
-flowchart TD
-    A["🐞 Bug reported"] --> B{"Can I reproduce it?"}
-    B -- No --> C["✅ Works on my machine"]
-    C --> D{"Is the client sure?"}
-    D -- Yes --> E["📸 Ask for a screenshot"]
-    E --> B
-    B -- Yes --> F{"Is it in production?"}
-    F -- No --> G["🤫 Fix it quietly"]
-    F -- Yes --> H["☕ Coffee first"]
-    H --> I["🧪 Write a failing test"]
-    I --> J["🔧 Fix it"]
-    J --> K{"All tests green?"}
-    K -- No --> H
-    K -- Yes --> L{"Is it Friday?"}
-    L -- Yes --> M["🗓️ Deploy on Monday"]
-    L -- No --> N["🚀 Ship it"]
-```
-
-<sub>🕵️ Secret 4/7. Every loop is based on a true story.</sub>
-
-</details>
 
 ---
 
@@ -280,7 +244,6 @@ flowchart TD
 
 <details>
 <summary><b>🦾 CLASSIFIED: how the code really gets written</b> <sub>· clearance required, click to open</sub></summary>
-<sub>🕵️ Secret 5/7</sub>
 <br/>
 
 <table>
@@ -319,38 +282,13 @@ flowchart TD
 
 </details>
 
-<details>
-<summary><b>⚠️ Do not open this</b></summary>
-<br/>
-
-Why did you open it? 😐
-
-<details>
-<summary><b>🚫 Seriously. Do not open this one.</b></summary>
-<br/>
-
-You never listen. Just like stakeholders and the acceptance criteria.
-
-<details>
-<summary><b>🚨 Last warning. Nothing to see here.</b></summary>
-<br/>
-
-Okay. You win. 🏆 **Secret 6/7: persistence unlocked.**
-
-Here's a cookie 🍪
-
-</details>
-</details>
-</details>
 
 ---
 
 <p align="center">
   <b>Let's build something useful together.</b><br/>
   <a href="https://www.linkedin.com/in/giorgi-tsulaia-25b086208">Connect on LinkedIn</a>
-  <br/><br/>
-  <sub>🏆 Secret 7/7: achievement unlocked, you scrolled all the way down. Most people stop at the stats.</sub>
 </p>
 
 <!-- Footer wave -->
-<img width="100%" src="./footer.svg" alt="" title="🌊 The bottom of the ocean. Nothing down here but footers, and you." />
+<img width="100%" src="./footer.svg" alt="" />

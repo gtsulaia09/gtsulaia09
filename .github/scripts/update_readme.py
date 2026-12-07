@@ -64,11 +64,31 @@ SIGN_OFFS = [
 ]
 
 
+def intercepted_commit(repos, day):
+    """One real commit message from a recently pushed project, a different one each day."""
+    messages = []
+    for r in repos[:4]:
+        try:
+            commits = api(f"/repos/{r['full_name']}/commits?per_page=40&author={USER}")
+        except Exception:
+            continue
+        for c in commits:
+            first = c["commit"]["message"].splitlines()[0].strip()
+            if first and not first.lower().startswith(("merge ", "revert \"")) and len(c["parents"]) < 2:
+                messages.append((r["name"], first))
+    if not messages:
+        return None
+    name, msg = messages[(day * 7919) % len(messages)]
+    msg = msg if len(msg) <= 46 else msg[:45].rstrip() + "…"
+    return f'"{msg}" ({name})'.replace("<", "&lt;").replace(">", "&gt;")
+
+
 def jarvis(repos, languages, stars):
     """A J.A.R.V.I.S.-style status report built from live numbers. The sign-off rotates daily."""
     now = datetime.now(timezone.utc)
     latest = repos[0] if repos else None
     live = sum(1 for r in repos if r.get("homepage"))
+    comms = intercepted_commit(repos, now.timetuple().tm_yday)
 
     def line(label, value):
         return f"  ▸ {label} {'.' * max(2, 22 - len(label))} {value}"
@@ -83,6 +103,7 @@ def jarvis(repos, languages, stars):
         line("Stars collected", stars),
         line("Coffee reserves", "critical ☕"),
         line("Vibe level", "100%"),
+        *(["", "  ▸ Intercepted transmission:", f"    {comms}"] if comms else []),
         "",
         f"&gt; {SIGN_OFFS[now.timetuple().tm_yday % len(SIGN_OFFS)]}",
         "",

@@ -12,6 +12,10 @@
   <img src="https://img.shields.io/badge/Remote%20%7C%20On--site-6366f1?style=for-the-badge" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gtsulaia09&label=Profile%20views&color=2c9fe5&style=for-the-badge" alt="Profile views" />
+</p>
+
 ---
 
 ## 👋 About me
@@ -26,6 +30,12 @@ domain:      Fintech · Payments · KYC/AML · iGaming
 languages:   Georgian (native) · Russian (native) · English (professional)
 looking_for: Remote or on-site roles in product, project management or development
 ```
+
+### 🔭 Right now
+
+- 🃏 Redesigning **[Croco Games](https://github.com/gtsulaia09/croco-games)**, an online room for Georgian card and board classics
+- 📚 Completing the **Yandex Practicum** Project Manager extended program
+- 🤝 Open to product, project management and development roles, remote or on-site
 
 ---
 
@@ -139,6 +149,22 @@ looking_for: Remote or on-site roles in product, project management or developme
 
 ---
 
+## 🔄 Recently updated
+
+<!-- RECENT:START -->
+| Project | What it is | Language | Updated |
+|:--|:--|:-:|:-:|
+| [**sports-intel-engine**](https://github.com/gtsulaia09/sports-intel-engine) | Turning live sports data into sharp insights and smarter match predictions. | TypeScript | just now |
+| [**neon-bloom-bouquet**](https://github.com/gtsulaia09/neon-bloom-bouquet) | An animated neon flower bouquet drawn on HTML canvas, with a dedication note only the owner can edit. A dig… | HTML | just now |
+| [**landFall**](https://github.com/gtsulaia09/landFall) | Provably fair multiplayer instant game: anchor at one of six harbors, the storm wrecks one, the survivors s… | TypeScript | just now |
+| [**ecommerce**](https://github.com/gtsulaia09/ecommerce) | Outlet marketplace with timed brand campaigns, concurrency-safe 20-minute stock reservations, a storefront… | TypeScript | just now |
+| [**bookReader**](https://github.com/gtsulaia09/bookReader) | Local-first studio that turns English books into Russian audiobooks — translated, narrated, private. | Python | just now |
+<!-- RECENT:END -->
+
+<sub>This table refreshes itself every day from my latest pushes.</sub>
+
+---
+
 ## 🛠️ Tech stack
 
 **Development**
@@ -170,6 +196,12 @@ looking_for: Remote or on-site roles in product, project management or developme
 - **Test like a user.** QA habits from day one: edge cases, regressions, real data.
 - **Keep everyone aligned.** Business, developers and clients speak through one backlog.
 
+<p align="center">
+  <img src="./assets/vibe-coder.jpg" width="380" alt="Tony Stark shaping a holographic Iron Man suit with his hands. Caption: Growing up is realizing Tony was a total vibe coder." />
+  <br/>
+  <sub>Same energy. Via <a href="https://x.com/krishdotdev">@krishdotdev</a></sub>
+</p>
+
 ---
 
 ## 🎓 Education & training
@@ -182,9 +214,33 @@ looking_for: Remote or on-site roles in product, project management or developme
 
 ## 📊 GitHub activity
 
+<!-- NUMBERS:START -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gtsulaia09&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gtsulaia09&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://img.shields.io/badge/Public%20projects-10-2c9fe5?style=for-the-badge" alt="Public projects: 10" />
+  <img src="https://img.shields.io/badge/Stars-9-f59e0b?style=for-the-badge" alt="Stars: 9" />
+  <img src="https://img.shields.io/badge/Languages-4-8b5cf6?style=for-the-badge" alt="Languages: 4" />
+  <img src="https://img.shields.io/badge/Top%20language-TypeScript-14b8a6?style=for-the-badge" alt="Top language: TypeScript" />
+</p>
+<!-- NUMBERS:END -->
+
+<p align="center">
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contributions over time" />
+</p>
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most committed languages" />
+</p>
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositories per language" />
+  <img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="When I commit (Tbilisi time)" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gtsulaia09/gtsulaia09/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gtsulaia09/gtsulaia09/output/github-snake.svg" />
+    <img width="100%" alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/gtsulaia09/gtsulaia09/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---

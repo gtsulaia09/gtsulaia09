@@ -18,7 +18,6 @@
   <img src="https://img.shields.io/badge/Remote%20%7C%20On--site-6366f1?style=for-the-badge" />
 </p>
 
-
 ---
 
 ## 👋 About me
@@ -242,46 +241,11 @@ looking_for: Remote or on-site roles in product, project management or developme
 
 ---
 
-<details>
-<summary><b>🦾 CLASSIFIED: how the code really gets written</b> <sub>· clearance required, click to open</sub></summary>
-<br/>
-
-<table>
-<tr>
-<td width="46%" valign="top">
-  <img src="./assets/vibe-coder.jpg" width="100%" alt="Tony Stark shaping a holographic Iron Man suit with his hands. Caption: Growing up is realizing Tony was a total vibe coder." />
+<p align="center">
+  <img src="./assets/vibe-coder.jpg" width="380" alt="Tony Stark shaping a holographic Iron Man suit with his hands. Caption: Growing up is realizing Tony was a total vibe coder." />
   <br/>
-  <sub>Exhibit A. Via <a href="https://x.com/krishdotdev">@krishdotdev</a></sub>
-</td>
-<td width="54%" valign="top">
-
-<!-- JARVIS:START -->
-<pre>
-&gt; J.A.R.V.I.S., status report.
-
-  ▸ Suits in the lab ...... 10 public projects
-  ▸ Flight-ready .......... 7 with live demos
-  ▸ Latest upgrade ........ sports-intel-engine (just now)
-  ▸ Primary alloy ......... TypeScript
-  ▸ Stars collected ....... 9
-  ▸ Coffee reserves ....... critical ☕
-  ▸ Vibe level ............ 100%
-
-  ▸ Intercepted transmission:
-    "Add a header Update button that refreshes mat…" (sports-intel-engine)
-
-&gt; Sir, the client would like it 'more premium'.
-
-  <sub>log updated 2026-12-07 17:11 UTC</sub>
-</pre>
-<!-- JARVIS:END -->
-
-</td>
-</tr>
-</table>
-
-</details>
-
+  <sub>Via <a href="https://x.com/krishdotdev">@krishdotdev</a></sub>
+</p>
 
 ---
 

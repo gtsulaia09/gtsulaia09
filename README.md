@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img height="46" src="https://komarev.com/ghpvc/?username=gtsulaia09&label=PROFILE%20VIEWS&color=ff3d71&style=for-the-badge" alt="Profile views" title="🎯 Secret 2/7: visitor #1000 gets bragging rights. Screenshot it and send it to me." />
+  <img width="260" src="https://komarev.com/ghpvc/?username=gtsulaia09&label=PROFILE%20VIEWS&color=ff3d71&style=for-the-badge" alt="Profile views" title="🎯 Secret 2/7: visitor #1000 gets bragging rights. Screenshot it and send it to me." />
   <br/>
   <sub>👀 …and you just became one of them. Hi!</sub>
 </p>

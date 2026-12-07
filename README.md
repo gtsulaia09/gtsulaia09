@@ -339,8 +339,6 @@ Okay. You win. 🏆 **Secret 6/7: persistence unlocked.**
 
 Here's a cookie 🍪
 
-If you made it this far, write **supra** in your first message to me, so I know you found it. 🕵️
-
 </details>
 </details>
 </details>

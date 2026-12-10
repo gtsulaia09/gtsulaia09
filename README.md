@@ -156,11 +156,11 @@ looking_for: Remote or on-site roles in product, project management or developme
 <!-- RECENT:START -->
 | Project | What it is | Language | Updated |
 |:--|:--|:-:|:-:|
-| [**sports-intel-engine**](https://github.com/gtsulaia09/sports-intel-engine) | Turning live sports data into sharp insights and smarter match predictions. | TypeScript | 5 hours ago |
-| [**croco-games**](https://github.com/gtsulaia09/croco-games) | Security-first multiplayer card & board game platform (Joker, Bura, Poker, Dominoes, Backgammon) on React +… | TypeScript | 20 hours ago |
-| [**neon-bloom-bouquet**](https://github.com/gtsulaia09/neon-bloom-bouquet) | An animated neon flower bouquet drawn on HTML canvas, with a dedication note only the owner can edit. A dig… | HTML | 2 days ago |
-| [**landFall**](https://github.com/gtsulaia09/landFall) | Provably fair multiplayer instant game: anchor at one of six harbors, the storm wrecks one, the survivors s… | TypeScript | 2 days ago |
-| [**ecommerce**](https://github.com/gtsulaia09/ecommerce) | Outlet marketplace with timed brand campaigns, concurrency-safe 20-minute stock reservations, a storefront… | TypeScript | 2 days ago |
+| [**mariamPortfolio**](https://github.com/gtsulaia09/mariamPortfolio) |  | TypeScript | 3 hours ago |
+| [**sports-intel-engine**](https://github.com/gtsulaia09/sports-intel-engine) | Turning live sports data into sharp insights and smarter match predictions. | TypeScript | 15 hours ago |
+| [**croco-games**](https://github.com/gtsulaia09/croco-games) | Security-first multiplayer card & board game platform (Joker, Bura, Poker, Dominoes, Backgammon) on React +… | TypeScript | 1 day ago |
+| [**neon-bloom-bouquet**](https://github.com/gtsulaia09/neon-bloom-bouquet) | An animated neon flower bouquet drawn on HTML canvas, with a dedication note only the owner can edit. A dig… | HTML | 3 days ago |
+| [**landFall**](https://github.com/gtsulaia09/landFall) | Provably fair multiplayer instant game: anchor at one of six harbors, the storm wrecks one, the survivors s… | TypeScript | 3 days ago |
 <!-- RECENT:END -->
 
 <sub>This table refreshes itself every day from my latest pushes.</sub>
@@ -212,7 +212,7 @@ looking_for: Remote or on-site roles in product, project management or developme
 
 <!-- NUMBERS:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Public%20projects-10-2c9fe5?style=for-the-badge" alt="Public projects: 10" />
+  <img src="https://img.shields.io/badge/Public%20projects-11-2c9fe5?style=for-the-badge" alt="Public projects: 11" />
   <img src="https://img.shields.io/badge/Stars-9-f59e0b?style=for-the-badge" alt="Stars: 9" />
   <img src="https://img.shields.io/badge/Languages-4-8b5cf6?style=for-the-badge" alt="Languages: 4" />
   <img src="https://img.shields.io/badge/Top%20language-TypeScript-14b8a6?style=for-the-badge" alt="Top language: TypeScript" />

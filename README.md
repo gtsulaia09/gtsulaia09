@@ -156,11 +156,11 @@ looking_for: Remote or on-site roles in product, project management or developme
 <!-- RECENT:START -->
 | Project | What it is | Language | Updated |
 |:--|:--|:-:|:-:|
-| [**mariamPortfolio**](https://github.com/gtsulaia09/mariamPortfolio) |  | TypeScript | 3 hours ago |
-| [**sports-intel-engine**](https://github.com/gtsulaia09/sports-intel-engine) | Turning live sports data into sharp insights and smarter match predictions. | TypeScript | 15 hours ago |
-| [**croco-games**](https://github.com/gtsulaia09/croco-games) | Security-first multiplayer card & board game platform (Joker, Bura, Poker, Dominoes, Backgammon) on React +… | TypeScript | 1 day ago |
-| [**neon-bloom-bouquet**](https://github.com/gtsulaia09/neon-bloom-bouquet) | An animated neon flower bouquet drawn on HTML canvas, with a dedication note only the owner can edit. A dig… | HTML | 3 days ago |
-| [**landFall**](https://github.com/gtsulaia09/landFall) | Provably fair multiplayer instant game: anchor at one of six harbors, the storm wrecks one, the survivors s… | TypeScript | 3 days ago |
+| [**sports-intel-engine**](https://github.com/gtsulaia09/sports-intel-engine) | Turning live sports data into sharp insights and smarter match predictions. | TypeScript | 4 hours ago |
+| [**navWeather**](https://github.com/gtsulaia09/navWeather) | WayTher — Weather-aware navigation: know where you'll be, when, and the exact forecast along your route. Fr… | TypeScript | 17 hours ago |
+| [**mariamPortfolio**](https://github.com/gtsulaia09/mariamPortfolio) |  | TypeScript | 1 day ago |
+| [**croco-games**](https://github.com/gtsulaia09/croco-games) | Security-first multiplayer card & board game platform (Joker, Bura, Poker, Dominoes, Backgammon) on React +… | TypeScript | 2 days ago |
+| [**neon-bloom-bouquet**](https://github.com/gtsulaia09/neon-bloom-bouquet) | An animated neon flower bouquet drawn on HTML canvas, with a dedication note only the owner can edit. A dig… | HTML | 4 days ago |
 <!-- RECENT:END -->
 
 <sub>This table refreshes itself every day from my latest pushes.</sub>

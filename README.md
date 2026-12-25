@@ -156,9 +156,9 @@ looking_for: Remote or on-site roles in product, project management or developme
 <!-- RECENT:START -->
 | Project | What it is | Language | Updated |
 |:--|:--|:-:|:-:|
-| [**croco-games**](https://github.com/gtsulaia09/croco-games) | Security-first multiplayer card & board game platform (Joker, Bura, Poker, Dominoes, Backgammon) on React +… | TypeScript | 5 days ago |
-| [**navWeather**](https://github.com/gtsulaia09/navWeather) | WayTher — Weather-aware navigation: know where you'll be, when, and the exact forecast along your route. Fr… | TypeScript | 1 week ago |
-| [**mariamPortfolio**](https://github.com/gtsulaia09/mariamPortfolio) |  | TypeScript | 1 week ago |
+| [**navWeather**](https://github.com/gtsulaia09/navWeather) | WayTher — Weather-aware navigation: know where you'll be, when, and the exact forecast along your route. Fr… | TypeScript | 8 hours ago |
+| [**croco-games**](https://github.com/gtsulaia09/croco-games) | Security-first multiplayer card & board game platform (Joker, Bura, Poker, Dominoes, Backgammon) on React +… | TypeScript | 6 days ago |
+| [**mariamPortfolio**](https://github.com/gtsulaia09/mariamPortfolio) |  | TypeScript | 2 weeks ago |
 | [**neon-bloom-bouquet**](https://github.com/gtsulaia09/neon-bloom-bouquet) | An animated neon flower bouquet drawn on HTML canvas, with a dedication note only the owner can edit. A dig… | HTML | 2 weeks ago |
 | [**landFall**](https://github.com/gtsulaia09/landFall) | Provably fair multiplayer instant game: anchor at one of six harbors, the storm wrecks one, the survivors s… | TypeScript | 2 weeks ago |
 <!-- RECENT:END -->
